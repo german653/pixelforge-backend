@@ -1,0 +1,5 @@
+node_modules
+# Los archivos .env se incluyen en el repo para facilitar el setup
+# .env
+# .env.*
+*.log
